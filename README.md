@@ -33,3 +33,19 @@ Phase 2 (GitHub) uses the real demo repo [family-recipe-book](https://github.com
 `lab.py` re-runs every command of Phase 1 in a throw-away folder (`/tmp/ghlab`) and saves the outputs.
 
 The passwords and PINs in episode 9 are fake demo values.
+
+## Phase 3: GitHub superpowers
+
+| Ep | Topic | Folder |
+|---|---|---|
+| 21 | GitHub Actions: your first robot | [video-21-github-actions](video-21-github-actions/) |
+| 22 | Checks on every pull request | [video-22-checks-on-pull-requests](video-22-checks-on-pull-requests/) |
+| 23 | Secrets: passwords done right | [video-23-secrets](video-23-secrets/) |
+| 24 | GitHub Pages: a free website | [video-24-github-pages](video-24-github-pages/) |
+| 25 | Protect main: branch protection rules | [video-25-protect-main](video-25-protect-main/) |
+| 26 | Releases and tags | [video-26-releases-and-tags](video-26-releases-and-tags/) |
+| 27 | Labels, milestones and Projects | [video-27-labels-milestones-projects](video-27-labels-milestones-projects/) |
+| 28 | Codespaces and github.dev: code in the browser | [video-28-codespaces](video-28-codespaces/) |
+| 29 | Errors clinic 3: broken robots and blocked merges | [video-29-errors-clinic-3](video-29-errors-clinic-3/) |
+
+`lab3.py` is the script we used for Phase 3 against the family-recipe-book repo. Some steps (Pages, the secret, the release, the protection rule) were done by hand on the website.
