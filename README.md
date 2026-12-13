@@ -49,3 +49,17 @@ The passwords and PINs in episode 9 are fake demo values.
 | 29 | Errors clinic 3: broken robots and blocked merges | [video-29-errors-clinic-3](video-29-errors-clinic-3/) |
 
 `lab3.py` is the script we used for Phase 3 against the family-recipe-book repo. Some steps (Pages, the secret, the release, the protection rule) were done by hand on the website.
+
+## Phase 4: Git in a real data team
+
+| Ep | Topic | Folder |
+|---|---|---|
+| 30 | Branching strategies: GitHub flow for real | [video-30-branching-strategies](video-30-branching-strategies/) |
+| 31 | Rewriting history safely: rebase, squash, cherry-pick | [video-31-rebase-squash-cherry-pick](video-31-rebase-squash-cherry-pick/) |
+| 32 | Rescue missions: reflog, a deleted branch, a leaked key | [video-32-rescue-missions](video-32-rescue-missions/) |
+| 33 | Data-repo hygiene: big files, Git LFS, notebooks | [video-33-data-repo-hygiene](video-33-data-repo-hygiene/) |
+| 34 | CI/CD for data: test every dag, deploy on merge | [video-34-ci-cd-for-data](video-34-ci-cd-for-data/) |
+| 35 | Copilot code review (explained) | [video-35-copilot-code-review](video-35-copilot-code-review/) |
+| 36 | Git & GitHub interview questions | [video-36-interview-questions](video-36-interview-questions/) |
+
+`lab4.py` is the script we used for Phase 4 against the IPL Airflow repo (https://github.com/naveenbandladata-creator/airflow-in-motion).
